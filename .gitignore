@@ -1,0 +1,9 @@
+__pycache__/
+*.log
+out/pilot*.jsonl
+out/cloud_pilot.jsonl
+out/cloud_attack.jsonl
+out/cloud_attack35.jsonl
+記事下書き.md
+.env
+out/score_final.txt
